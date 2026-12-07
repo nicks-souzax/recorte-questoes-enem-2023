@@ -1,0 +1,4 @@
+pypdfium2
+numpy
+Pillow
+pytesseract
